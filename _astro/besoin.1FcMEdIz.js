@@ -1,0 +1,1 @@
+import{E as e}from"./runtime-core.esm-bundler.DOV2GWu3.js";var t=e(``),n={panne:`bg-rouge`,installation:`bg-bleu`,ordre:`bg-jaune`,conseil:`bg-vert`};export{t as n,n as t};
